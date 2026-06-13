@@ -1,0 +1,5 @@
+# Ignore python helper scripts
+*.py
+
+# Ignore system files
+.DS_Store

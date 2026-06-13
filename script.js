@@ -11,7 +11,13 @@ document.addEventListener('DOMContentLoaded', () => {
             navLinks.classList.toggle('active');
         });
         
-
+        document.addEventListener('click', (e) => {
+            if (!hamburger.contains(e.target) && !navLinks.contains(e.target) && navLinks.classList.contains('active')) {
+                hamburger.classList.remove('active');
+                navLinks.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+            }
+        });
     }
 
 
@@ -99,96 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }
         }
-
-        // SPA Navigation Intercept
-        const link = e.target.closest('a');
-        if (!link || link.target === '_blank' || link.hasAttribute('download')) return;
-        
-        const url = new URL(link.href, window.location.href);
-        if (url.origin !== window.location.origin) return;
-        if (url.pathname === window.location.pathname && url.hash) return;
-        if (url.pathname.endsWith('.pdf') || url.pathname.endsWith('.mp4') || url.pathname.endsWith('.png')) return;
-        
-        // Don't intercept tel: links
-        if (url.protocol === 'tel:') return;
-
-        e.preventDefault();
-
-        // Close mobile nav if open
-        if (hamburger && navLinks) {
-            hamburger.classList.remove('active');
-            hamburger.setAttribute('aria-expanded', 'false');
-            navLinks.classList.remove('active');
-        }
-
-        await navigateTo(url.href);
     });
-
-    // ── SPA Routing Logic ──────────────────────────────────────
-    window.addEventListener('popstate', () => {
-        navigateTo(window.location.href, false);
-    });
-
-    async function navigateTo(url, push = true) {
-        try {
-            const response = await fetch(url);
-            if (!response.ok) throw new Error('Network error');
-            const html = await response.text();
-            
-            const parser = new DOMParser();
-            const doc = parser.parseFromString(html, 'text/html');
-            
-            // Swap main content securely
-            const newMain = doc.querySelector('main.main-content');
-            const currentMain = document.querySelector('main.main-content');
-            if (newMain && currentMain) {
-                currentMain.innerHTML = newMain.innerHTML;
-                currentMain.className = newMain.className;
-            }
-
-
-
-            // Swap modals dynamically
-            document.querySelectorAll('.modal-overlay, .lightbox-overlay').forEach(m => m.remove());
-            doc.querySelectorAll('.modal-overlay, .lightbox-overlay').forEach(m => document.body.appendChild(m));
-
-            // Swap background image if it has changed
-            const newImgSrc = doc.querySelector('#bg-image')?.getAttribute('src');
-            const currentImg = document.getElementById('bg-image');
-            if (newImgSrc && currentImg) {
-                if (currentImg.getAttribute('src') !== newImgSrc) {
-                    currentImg.setAttribute('src', newImgSrc);
-                }
-            }
-
-            // Update title
-            document.title = doc.title;
-
-            // Update active nav link
-            const pathname = new URL(url).pathname;
-            document.querySelectorAll('.nav-links a').forEach(a => {
-                a.classList.remove('active');
-                const href = a.getAttribute('href');
-                if (pathname.endsWith(href) || (pathname.endsWith('/') && href === 'index.html')) {
-                    a.classList.add('active');
-                }
-            });
-
-            if (push) {
-                window.history.pushState({}, '', url);
-            }
-
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-            
-            // Re-initialize dynamic components
-            initMobileCollapse();
-            initReadMoreText();
-            initMarquees();
-        } catch (error) {
-            console.error('SPA Navigation failed:', error);
-            window.location.href = url; // Hard fallback
-        }
-    }
 
     // ── Accordion Logic ────────────────────────────────────────
     document.body.addEventListener('click', e => {
@@ -199,12 +116,12 @@ document.addEventListener('DOMContentLoaded', () => {
         const isFAQ = item.closest('#faq'); // if it is FAQ, maybe close others? We'll just toggle for now.
         
         // If we want only one open at a time in the same container:
-        const container = item.parentElement;
-        const currentActive = container.querySelector('.accordion-item.active');
+        // const container = item.parentElement;
+        // const currentActive = container.querySelector('.accordion-item.active');
         
-        if (currentActive && currentActive !== item) {
-            currentActive.classList.remove('active');
-        }
+        // if (currentActive && currentActive !== item) {
+        //     currentActive.classList.remove('active');
+        // }
         
         item.classList.toggle('active');
     });

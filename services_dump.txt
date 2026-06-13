@@ -1,0 +1,191 @@
+service-ac-repair.html:                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-ac-repair.html-                            <option value="" disabled>Service Needed</option>
+service-ac-repair.html-                            <option value="diagnostics">Engine Diagnostics</option>
+service-ac-repair.html-                            <option value="oil-change">Oil Change</option>
+service-ac-repair.html-                            <option value="brakes">Brakes & Rotors</option>
+service-ac-repair.html-                            <option value="battery">Battery, Starter, Alternator</option>
+service-ac-repair.html-                            <option value="suspension">Suspension & Steering</option>
+service-ac-repair.html-                            <option value="ac-repair" selected>A/C Repair</option>
+service-ac-repair.html-                            <option value="other">Other Repair</option>
+service-ac-repair.html-                        </select>
+service-ac-repair.html-                        <button type="submit" class="full-width btn-cyan" style="margin-top:0.5rem;">Get My Free Quote</button>
+--
+service-ac-repair.html:                <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-ac-repair.html-                    <option value="" disabled>Service Needed</option>
+service-ac-repair.html-                    <option value="diagnostics">Engine Diagnostics</option>
+service-ac-repair.html-                    <option value="oil-change">Oil Change</option>
+service-ac-repair.html-                    <option value="brakes">Brakes & Rotors</option>
+service-ac-repair.html-                    <option value="battery">Battery, Starter, Alternator</option>
+service-ac-repair.html-                    <option value="suspension">Suspension & Steering</option>
+service-ac-repair.html-                    <option value="ac-repair" selected>A/C Repair</option>
+service-ac-repair.html-                    <option value="other">Other Repair</option>
+service-ac-repair.html-                </select>
+service-ac-repair.html-                <textarea aria-label="Tell us about the issue..." placeholder="Tell us about the issue..." rows="4" required></textarea>
+--
+service-battery-starter.html:                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-battery-starter.html-                            <option value="" disabled>Service Needed</option>
+service-battery-starter.html-                            <option value="diagnostics">Engine Diagnostics</option>
+service-battery-starter.html-                            <option value="oil-change">Oil Change</option>
+service-battery-starter.html-                            <option value="brakes">Brakes & Rotors</option>
+service-battery-starter.html-                            <option value="battery" selected>Battery, Starter, Alternator</option>
+service-battery-starter.html-                            <option value="suspension">Suspension & Steering</option>
+service-battery-starter.html-                            <option value="ac-repair">A/C Repair</option>
+service-battery-starter.html-                            <option value="other">Other Repair</option>
+service-battery-starter.html-                        </select>
+service-battery-starter.html-                        <button type="submit" class="full-width btn-cyan" style="margin-top:0.5rem;">Get My Free Quote</button>
+--
+service-battery-starter.html:                <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-battery-starter.html-                    <option value="" disabled>Service Needed</option>
+service-battery-starter.html-                    <option value="diagnostics">Engine Diagnostics</option>
+service-battery-starter.html-                    <option value="oil-change">Oil Change</option>
+service-battery-starter.html-                    <option value="brakes">Brakes & Rotors</option>
+service-battery-starter.html-                    <option value="battery" selected>Battery, Starter, Alternator</option>
+service-battery-starter.html-                    <option value="suspension">Suspension & Steering</option>
+service-battery-starter.html-                    <option value="ac-repair">A/C Repair</option>
+service-battery-starter.html-                    <option value="other">Other Repair</option>
+service-battery-starter.html-                </select>
+service-battery-starter.html-                <textarea aria-label="Tell us about the issue..." placeholder="Tell us about the issue..." rows="4" required></textarea>
+--
+service-brakes-rotors.html:                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-brakes-rotors.html-                            <option value="" disabled>Service Needed</option>
+service-brakes-rotors.html-                            <option value="diagnostics">Engine Diagnostics</option>
+service-brakes-rotors.html-                            <option value="oil-change">Oil Change</option>
+service-brakes-rotors.html-                            <option value="brakes" selected>Brakes & Rotors</option>
+service-brakes-rotors.html-                            <option value="battery">Battery, Starter, Alternator</option>
+service-brakes-rotors.html-                            <option value="suspension">Suspension & Steering</option>
+service-brakes-rotors.html-                            <option value="ac-repair">A/C Repair</option>
+service-brakes-rotors.html-                            <option value="other">Other Repair</option>
+service-brakes-rotors.html-                        </select>
+service-brakes-rotors.html-                        <button type="submit" class="full-width btn-cyan" style="margin-top:0.5rem;">Get My Free Quote</button>
+--
+service-brakes-rotors.html:                <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-brakes-rotors.html-                    <option value="" disabled>Service Needed</option>
+service-brakes-rotors.html-                    <option value="diagnostics">Engine Diagnostics</option>
+service-brakes-rotors.html-                    <option value="oil-change">Oil Change</option>
+service-brakes-rotors.html-                    <option value="brakes" selected>Brakes & Rotors</option>
+service-brakes-rotors.html-                    <option value="battery">Battery, Starter, Alternator</option>
+service-brakes-rotors.html-                    <option value="suspension">Suspension & Steering</option>
+service-brakes-rotors.html-                    <option value="ac-repair">A/C Repair</option>
+service-brakes-rotors.html-                    <option value="other">Other Repair</option>
+service-brakes-rotors.html-                </select>
+service-brakes-rotors.html-                <textarea aria-label="Tell us about the issue..." placeholder="Tell us about the issue..." rows="4" required></textarea>
+--
+service-diagnostics.html:                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-diagnostics.html-                            <option value="" disabled>Service Needed</option>
+service-diagnostics.html-                            <option value="diagnostics" selected>Engine Diagnostics</option>
+service-diagnostics.html-                            <option value="oil-change">Oil Change</option>
+service-diagnostics.html-                            <option value="brakes">Brakes & Rotors</option>
+service-diagnostics.html-                            <option value="battery">Battery, Starter, Alternator</option>
+service-diagnostics.html-                            <option value="suspension">Suspension & Steering</option>
+service-diagnostics.html-                            <option value="ac-repair">A/C Repair</option>
+service-diagnostics.html-                            <option value="other">Other Repair</option>
+service-diagnostics.html-                        </select>
+service-diagnostics.html-                        <button type="submit" class="full-width btn-cyan" style="margin-top:0.5rem;">Get My Free Quote</button>
+--
+service-diagnostics.html:                <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-diagnostics.html-                    <option value="" disabled>Service Needed</option>
+service-diagnostics.html-                    <option value="diagnostics" selected>Engine Diagnostics</option>
+service-diagnostics.html-                    <option value="oil-change">Oil Change</option>
+service-diagnostics.html-                    <option value="brakes">Brakes & Rotors</option>
+service-diagnostics.html-                    <option value="battery">Battery, Starter, Alternator</option>
+service-diagnostics.html-                    <option value="suspension">Suspension & Steering</option>
+service-diagnostics.html-                    <option value="ac-repair">A/C Repair</option>
+service-diagnostics.html-                    <option value="other">Other Repair</option>
+service-diagnostics.html-                </select>
+service-diagnostics.html-                <textarea aria-label="Tell us about the issue..." placeholder="Tell us about the issue..." rows="4" required></textarea>
+--
+service-oil-change.html:                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-oil-change.html-                            <option value="" disabled>Service Needed</option>
+service-oil-change.html-                            <option value="diagnostics">Engine Diagnostics</option>
+service-oil-change.html-                            <option value="oil-change" selected>Oil Change</option>
+service-oil-change.html-                            <option value="brakes">Brakes & Rotors</option>
+service-oil-change.html-                            <option value="battery">Battery, Starter, Alternator</option>
+service-oil-change.html-                            <option value="suspension">Suspension & Steering</option>
+service-oil-change.html-                            <option value="ac-repair">A/C Repair</option>
+service-oil-change.html-                            <option value="other">Other Repair</option>
+service-oil-change.html-                        </select>
+service-oil-change.html-                        <button type="submit" class="full-width btn-cyan" style="margin-top:0.5rem;">Get My Free Quote</button>
+--
+service-oil-change.html:                <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-oil-change.html-                    <option value="" disabled>Service Needed</option>
+service-oil-change.html-                    <option value="diagnostics">Engine Diagnostics</option>
+service-oil-change.html-                    <option value="oil-change" selected>Oil Change</option>
+service-oil-change.html-                    <option value="brakes">Brakes & Rotors</option>
+service-oil-change.html-                    <option value="battery">Battery, Starter, Alternator</option>
+service-oil-change.html-                    <option value="suspension">Suspension & Steering</option>
+service-oil-change.html-                    <option value="ac-repair">A/C Repair</option>
+service-oil-change.html-                    <option value="other">Other Repair</option>
+service-oil-change.html-                </select>
+service-oil-change.html-                <textarea aria-label="Tell us about the issue..." placeholder="Tell us about the issue..." rows="4" required></textarea>
+--
+service-suspension.html:                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-suspension.html-                            <option value="" disabled>Service Needed</option>
+service-suspension.html-                            <option value="diagnostics">Engine Diagnostics</option>
+service-suspension.html-                            <option value="oil-change">Oil Change</option>
+service-suspension.html-                            <option value="brakes">Brakes & Rotors</option>
+service-suspension.html-                            <option value="battery">Battery, Starter, Alternator</option>
+service-suspension.html-                            <option value="suspension" selected>Suspension & Steering</option>
+service-suspension.html-                            <option value="ac-repair">A/C Repair</option>
+service-suspension.html-                            <option value="other">Other Repair</option>
+service-suspension.html-                        </select>
+service-suspension.html-                        <button type="submit" class="full-width btn-cyan" style="margin-top:0.5rem;">Get My Free Quote</button>
+--
+service-suspension.html:                <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-suspension.html-                    <option value="" disabled>Service Needed</option>
+service-suspension.html-                    <option value="diagnostics">Engine Diagnostics</option>
+service-suspension.html-                    <option value="oil-change">Oil Change</option>
+service-suspension.html-                    <option value="brakes">Brakes & Rotors</option>
+service-suspension.html-                    <option value="battery">Battery, Starter, Alternator</option>
+service-suspension.html-                    <option value="suspension" selected>Suspension & Steering</option>
+service-suspension.html-                    <option value="ac-repair">A/C Repair</option>
+service-suspension.html-                    <option value="other">Other Repair</option>
+service-suspension.html-                </select>
+service-suspension.html-                <textarea aria-label="Tell us about the issue..." placeholder="Tell us about the issue..." rows="4" required></textarea>
+--
+service-tune-up.html:                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-tune-up.html-                            <option value="" disabled>Service Needed</option>
+service-tune-up.html-                            <option value="diagnostics">Engine Diagnostics</option>
+service-tune-up.html-                            <option value="oil-change">Oil Change</option>
+service-tune-up.html-                            <option value="brakes">Brakes & Rotors</option>
+service-tune-up.html-                            <option value="battery">Battery, Starter, Alternator</option>
+service-tune-up.html-                            <option value="suspension">Suspension & Steering</option>
+service-tune-up.html-                            <option value="ac-repair">A/C Repair</option>
+service-tune-up.html-                            <option value="other" selected>Tune Up / Spark Plugs</option>
+service-tune-up.html-                        </select>
+service-tune-up.html-                        <button type="submit" class="full-width btn-cyan" style="margin-top:0.5rem;">Get My Free Quote</button>
+--
+service-tune-up.html:                <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-tune-up.html-                    <option value="" disabled>Service Needed</option>
+service-tune-up.html-                    <option value="diagnostics">Engine Diagnostics</option>
+service-tune-up.html-                    <option value="oil-change">Oil Change</option>
+service-tune-up.html-                    <option value="brakes">Brakes & Rotors</option>
+service-tune-up.html-                    <option value="battery">Battery, Starter, Alternator</option>
+service-tune-up.html-                    <option value="suspension">Suspension & Steering</option>
+service-tune-up.html-                    <option value="ac-repair">A/C Repair</option>
+service-tune-up.html-                    <option value="other" selected>Tune Up / Spark Plugs</option>
+service-tune-up.html-                </select>
+service-tune-up.html-                <textarea aria-label="Tell us about the issue..." placeholder="Tell us about the issue..." rows="4" required></textarea>
+--
+service-valve-cover.html:                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-valve-cover.html-                            <option value="" disabled>Service Needed</option>
+service-valve-cover.html-                            <option value="diagnostics">Engine Diagnostics</option>
+service-valve-cover.html-                            <option value="oil-change">Oil Change</option>
+service-valve-cover.html-                            <option value="brakes">Brakes & Rotors</option>
+service-valve-cover.html-                            <option value="battery">Battery, Starter, Alternator</option>
+service-valve-cover.html-                            <option value="suspension">Suspension & Steering</option>
+service-valve-cover.html-                            <option value="ac-repair">A/C Repair</option>
+service-valve-cover.html-                            <option value="other" selected>Other Repair (Valve Cover)</option>
+service-valve-cover.html-                        </select>
+service-valve-cover.html-                        <button type="submit" class="full-width btn-cyan" style="margin-top:0.5rem;">Get My Free Quote</button>
+--
+service-valve-cover.html:                <select required style="margin-bottom: 0.5rem; width: 100%;">
+service-valve-cover.html-                    <option value="" disabled>Service Needed</option>
+service-valve-cover.html-                    <option value="diagnostics">Engine Diagnostics</option>
+service-valve-cover.html-                    <option value="oil-change">Oil Change</option>
+service-valve-cover.html-                    <option value="brakes">Brakes & Rotors</option>
+service-valve-cover.html-                    <option value="battery">Battery, Starter, Alternator</option>
+service-valve-cover.html-                    <option value="suspension">Suspension & Steering</option>
+service-valve-cover.html-                    <option value="ac-repair">A/C Repair</option>
+service-valve-cover.html-                    <option value="other" selected>Other Repair</option>
+service-valve-cover.html-                </select>
+service-valve-cover.html-                <textarea aria-label="Tell us about the issue..." placeholder="Tell us about the issue..." rows="4" required></textarea>

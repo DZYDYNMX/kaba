@@ -1,0 +1,359 @@
+area-camden.html:                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+area-camden.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-camden.html-                            <input type="text" placeholder="First Name" required>
+area-camden.html-                            <input type="text" placeholder="Last Name" required>
+area-camden.html-                        </div>
+area-camden.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-camden.html-                            <input type="tel" placeholder="Phone" required>
+area-camden.html-                            <input type="email" placeholder="Email">
+area-camden.html-                        </div>
+area-camden.html-                        <input type="text" placeholder="Address or City" value="Camden" required style="margin-bottom: 0.5rem; width: 100%;">
+area-camden.html-                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-camden.html-                            <option value="" disabled selected>Service Needed</option>
+area-camden.html-                            <option value="diagnostics">Engine Diagnostics</option>
+area-camden.html-                            <option value="oil-change">Oil Change</option>
+area-camden.html-                            <option value="brakes">Brakes & Rotors</option>
+area-camden.html-                            <option value="battery">Battery, Starter, Alternator</option>
+area-camden.html-                            <option value="suspension">Suspension & Steering</option>
+area-camden.html-                            <option value="ac-repair">A/C Repair</option>
+area-camden.html-                            <option value="other">Other Repair</option>
+--
+area-camden.html:            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.closest('.modal-overlay').classList.remove('active'); document.body.classList.remove('no-scroll');">
+area-camden.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-camden.html-                    <input type="text" placeholder="First Name" required>
+area-camden.html-                    <input type="text" placeholder="Last Name" required>
+area-camden.html-                </div>
+area-camden.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-camden.html-                    <input type="tel" placeholder="Phone" required>
+area-camden.html-                    <input type="email" placeholder="Email">
+area-camden.html-                </div>
+area-camden.html-                <input type="text" placeholder="Address or City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-camden.html-                <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-camden.html-                    <option value="" disabled>Service Needed</option>
+area-camden.html-                    <option value="diagnostics">Engine Diagnostics</option>
+area-camden.html-                    <option value="oil-change">Oil Change</option>
+area-camden.html-                    <option value="brakes">Brakes & Rotors</option>
+area-camden.html-                    <option value="battery">Battery, Starter, Alternator</option>
+area-camden.html-                    <option value="suspension">Suspension & Steering</option>
+area-camden.html-                    <option value="ac-repair">A/C Repair</option>
+area-camden.html-                    <option value="other" selected>Other Repair</option>
+--
+area-center-city.html:                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+area-center-city.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-center-city.html-                            <input type="text" placeholder="First Name" required>
+area-center-city.html-                            <input type="text" placeholder="Last Name" required>
+area-center-city.html-                        </div>
+area-center-city.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-center-city.html-                            <input type="tel" placeholder="Phone" required>
+area-center-city.html-                            <input type="email" placeholder="Email">
+area-center-city.html-                        </div>
+area-center-city.html-                        <input type="text" placeholder="Address or City" value="Center City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-center-city.html-                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-center-city.html-                            <option value="" disabled selected>Service Needed</option>
+area-center-city.html-                            <option value="diagnostics">Engine Diagnostics</option>
+area-center-city.html-                            <option value="oil-change">Oil Change</option>
+area-center-city.html-                            <option value="brakes">Brakes & Rotors</option>
+area-center-city.html-                            <option value="battery">Battery, Starter, Alternator</option>
+area-center-city.html-                            <option value="suspension">Suspension & Steering</option>
+area-center-city.html-                            <option value="ac-repair">A/C Repair</option>
+area-center-city.html-                            <option value="other">Other Repair</option>
+--
+area-center-city.html:            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.closest('.modal-overlay').classList.remove('active'); document.body.classList.remove('no-scroll');">
+area-center-city.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-center-city.html-                    <input type="text" placeholder="First Name" required>
+area-center-city.html-                    <input type="text" placeholder="Last Name" required>
+area-center-city.html-                </div>
+area-center-city.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-center-city.html-                    <input type="tel" placeholder="Phone" required>
+area-center-city.html-                    <input type="email" placeholder="Email">
+area-center-city.html-                </div>
+area-center-city.html-                <input type="text" placeholder="Address or City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-center-city.html-                <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-center-city.html-                    <option value="" disabled>Service Needed</option>
+area-center-city.html-                    <option value="diagnostics">Engine Diagnostics</option>
+area-center-city.html-                    <option value="oil-change">Oil Change</option>
+area-center-city.html-                    <option value="brakes">Brakes & Rotors</option>
+area-center-city.html-                    <option value="battery">Battery, Starter, Alternator</option>
+area-center-city.html-                    <option value="suspension">Suspension & Steering</option>
+area-center-city.html-                    <option value="ac-repair">A/C Repair</option>
+area-center-city.html-                    <option value="other" selected>Other Repair</option>
+--
+area-cherry-hill.html:                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+area-cherry-hill.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-cherry-hill.html-                            <input type="text" placeholder="First Name" required>
+area-cherry-hill.html-                            <input type="text" placeholder="Last Name" required>
+area-cherry-hill.html-                        </div>
+area-cherry-hill.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-cherry-hill.html-                            <input type="tel" placeholder="Phone" required>
+area-cherry-hill.html-                            <input type="email" placeholder="Email">
+area-cherry-hill.html-                        </div>
+area-cherry-hill.html-                        <input type="text" placeholder="Address or City" value="Cherry Hill" required style="margin-bottom: 0.5rem; width: 100%;">
+area-cherry-hill.html-                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-cherry-hill.html-                            <option value="" disabled selected>Service Needed</option>
+area-cherry-hill.html-                            <option value="diagnostics">Engine Diagnostics</option>
+area-cherry-hill.html-                            <option value="oil-change">Oil Change</option>
+area-cherry-hill.html-                            <option value="brakes">Brakes & Rotors</option>
+area-cherry-hill.html-                            <option value="battery">Battery, Starter, Alternator</option>
+area-cherry-hill.html-                            <option value="suspension">Suspension & Steering</option>
+area-cherry-hill.html-                            <option value="ac-repair">A/C Repair</option>
+area-cherry-hill.html-                            <option value="other">Other Repair</option>
+--
+area-cherry-hill.html:            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.closest('.modal-overlay').classList.remove('active'); document.body.classList.remove('no-scroll');">
+area-cherry-hill.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-cherry-hill.html-                    <input type="text" placeholder="First Name" required>
+area-cherry-hill.html-                    <input type="text" placeholder="Last Name" required>
+area-cherry-hill.html-                </div>
+area-cherry-hill.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-cherry-hill.html-                    <input type="tel" placeholder="Phone" required>
+area-cherry-hill.html-                    <input type="email" placeholder="Email">
+area-cherry-hill.html-                </div>
+area-cherry-hill.html-                <input type="text" placeholder="Address or City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-cherry-hill.html-                <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-cherry-hill.html-                    <option value="" disabled>Service Needed</option>
+area-cherry-hill.html-                    <option value="diagnostics">Engine Diagnostics</option>
+area-cherry-hill.html-                    <option value="oil-change">Oil Change</option>
+area-cherry-hill.html-                    <option value="brakes">Brakes & Rotors</option>
+area-cherry-hill.html-                    <option value="battery">Battery, Starter, Alternator</option>
+area-cherry-hill.html-                    <option value="suspension">Suspension & Steering</option>
+area-cherry-hill.html-                    <option value="ac-repair">A/C Repair</option>
+area-cherry-hill.html-                    <option value="other" selected>Other Repair</option>
+--
+area-gloucester-city.html:                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+area-gloucester-city.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-gloucester-city.html-                            <input type="text" placeholder="First Name" required>
+area-gloucester-city.html-                            <input type="text" placeholder="Last Name" required>
+area-gloucester-city.html-                        </div>
+area-gloucester-city.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-gloucester-city.html-                            <input type="tel" placeholder="Phone" required>
+area-gloucester-city.html-                            <input type="email" placeholder="Email">
+area-gloucester-city.html-                        </div>
+area-gloucester-city.html-                        <input type="text" placeholder="Address or City" value="Gloucester City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-gloucester-city.html-                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-gloucester-city.html-                            <option value="" disabled selected>Service Needed</option>
+area-gloucester-city.html-                            <option value="diagnostics">Engine Diagnostics</option>
+area-gloucester-city.html-                            <option value="oil-change">Oil Change</option>
+area-gloucester-city.html-                            <option value="brakes">Brakes & Rotors</option>
+area-gloucester-city.html-                            <option value="battery">Battery, Starter, Alternator</option>
+area-gloucester-city.html-                            <option value="suspension">Suspension & Steering</option>
+area-gloucester-city.html-                            <option value="ac-repair">A/C Repair</option>
+area-gloucester-city.html-                            <option value="other">Other Repair</option>
+--
+area-gloucester-city.html:            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.closest('.modal-overlay').classList.remove('active'); document.body.classList.remove('no-scroll');">
+area-gloucester-city.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-gloucester-city.html-                    <input type="text" placeholder="First Name" required>
+area-gloucester-city.html-                    <input type="text" placeholder="Last Name" required>
+area-gloucester-city.html-                </div>
+area-gloucester-city.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-gloucester-city.html-                    <input type="tel" placeholder="Phone" required>
+area-gloucester-city.html-                    <input type="email" placeholder="Email">
+area-gloucester-city.html-                </div>
+area-gloucester-city.html-                <input type="text" placeholder="Address or City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-gloucester-city.html-                <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-gloucester-city.html-                    <option value="" disabled>Service Needed</option>
+area-gloucester-city.html-                    <option value="diagnostics">Engine Diagnostics</option>
+area-gloucester-city.html-                    <option value="oil-change">Oil Change</option>
+area-gloucester-city.html-                    <option value="brakes">Brakes & Rotors</option>
+area-gloucester-city.html-                    <option value="battery">Battery, Starter, Alternator</option>
+area-gloucester-city.html-                    <option value="suspension">Suspension & Steering</option>
+area-gloucester-city.html-                    <option value="ac-repair">A/C Repair</option>
+area-gloucester-city.html-                    <option value="other" selected>Other Repair</option>
+--
+area-new-jersey.html:                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+area-new-jersey.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-new-jersey.html-                            <input type="text" placeholder="First Name" required>
+area-new-jersey.html-                            <input type="text" placeholder="Last Name" required>
+area-new-jersey.html-                        </div>
+area-new-jersey.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-new-jersey.html-                            <input type="tel" placeholder="Phone" required>
+area-new-jersey.html-                            <input type="email" placeholder="Email">
+area-new-jersey.html-                        </div>
+area-new-jersey.html-                        <input type="text" placeholder="Address or City" value="New Jersey" required style="margin-bottom: 0.5rem; width: 100%;">
+area-new-jersey.html-                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-new-jersey.html-                            <option value="" disabled selected>Service Needed</option>
+area-new-jersey.html-                            <option value="diagnostics">Engine Diagnostics</option>
+area-new-jersey.html-                            <option value="oil-change">Oil Change</option>
+area-new-jersey.html-                            <option value="brakes">Brakes & Rotors</option>
+area-new-jersey.html-                            <option value="battery">Battery, Starter, Alternator</option>
+area-new-jersey.html-                            <option value="suspension">Suspension & Steering</option>
+area-new-jersey.html-                            <option value="ac-repair">A/C Repair</option>
+area-new-jersey.html-                            <option value="other">Other Repair</option>
+--
+area-new-jersey.html:            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.closest('.modal-overlay').classList.remove('active'); document.body.classList.remove('no-scroll');">
+area-new-jersey.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-new-jersey.html-                    <input type="text" placeholder="First Name" required>
+area-new-jersey.html-                    <input type="text" placeholder="Last Name" required>
+area-new-jersey.html-                </div>
+area-new-jersey.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-new-jersey.html-                    <input type="tel" placeholder="Phone" required>
+area-new-jersey.html-                    <input type="email" placeholder="Email">
+area-new-jersey.html-                </div>
+area-new-jersey.html-                <input type="text" placeholder="Address or City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-new-jersey.html-                <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-new-jersey.html-                    <option value="" disabled>Service Needed</option>
+area-new-jersey.html-                    <option value="diagnostics">Engine Diagnostics</option>
+area-new-jersey.html-                    <option value="oil-change">Oil Change</option>
+area-new-jersey.html-                    <option value="brakes">Brakes & Rotors</option>
+area-new-jersey.html-                    <option value="battery">Battery, Starter, Alternator</option>
+area-new-jersey.html-                    <option value="suspension">Suspension & Steering</option>
+area-new-jersey.html-                    <option value="ac-repair">A/C Repair</option>
+area-new-jersey.html-                    <option value="other" selected>Other Repair</option>
+--
+area-pennsauken.html:                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+area-pennsauken.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-pennsauken.html-                            <input type="text" placeholder="First Name" required>
+area-pennsauken.html-                            <input type="text" placeholder="Last Name" required>
+area-pennsauken.html-                        </div>
+area-pennsauken.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-pennsauken.html-                            <input type="tel" placeholder="Phone" required>
+area-pennsauken.html-                            <input type="email" placeholder="Email">
+area-pennsauken.html-                        </div>
+area-pennsauken.html-                        <input type="text" placeholder="Address or City" value="Pennsauken" required style="margin-bottom: 0.5rem; width: 100%;">
+area-pennsauken.html-                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-pennsauken.html-                            <option value="" disabled selected>Service Needed</option>
+area-pennsauken.html-                            <option value="diagnostics">Engine Diagnostics</option>
+area-pennsauken.html-                            <option value="oil-change">Oil Change</option>
+area-pennsauken.html-                            <option value="brakes">Brakes & Rotors</option>
+area-pennsauken.html-                            <option value="battery">Battery, Starter, Alternator</option>
+area-pennsauken.html-                            <option value="suspension">Suspension & Steering</option>
+area-pennsauken.html-                            <option value="ac-repair">A/C Repair</option>
+area-pennsauken.html-                            <option value="other">Other Repair</option>
+--
+area-pennsauken.html:            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.closest('.modal-overlay').classList.remove('active'); document.body.classList.remove('no-scroll');">
+area-pennsauken.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-pennsauken.html-                    <input type="text" placeholder="First Name" required>
+area-pennsauken.html-                    <input type="text" placeholder="Last Name" required>
+area-pennsauken.html-                </div>
+area-pennsauken.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-pennsauken.html-                    <input type="tel" placeholder="Phone" required>
+area-pennsauken.html-                    <input type="email" placeholder="Email">
+area-pennsauken.html-                </div>
+area-pennsauken.html-                <input type="text" placeholder="Address or City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-pennsauken.html-                <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-pennsauken.html-                    <option value="" disabled>Service Needed</option>
+area-pennsauken.html-                    <option value="diagnostics">Engine Diagnostics</option>
+area-pennsauken.html-                    <option value="oil-change">Oil Change</option>
+area-pennsauken.html-                    <option value="brakes">Brakes & Rotors</option>
+area-pennsauken.html-                    <option value="battery">Battery, Starter, Alternator</option>
+area-pennsauken.html-                    <option value="suspension">Suspension & Steering</option>
+area-pennsauken.html-                    <option value="ac-repair">A/C Repair</option>
+area-pennsauken.html-                    <option value="other" selected>Other Repair</option>
+--
+area-philadelphia.html:                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+area-philadelphia.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-philadelphia.html-                            <input type="text" placeholder="First Name" required>
+area-philadelphia.html-                            <input type="text" placeholder="Last Name" required>
+area-philadelphia.html-                        </div>
+area-philadelphia.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-philadelphia.html-                            <input type="tel" placeholder="Phone" required>
+area-philadelphia.html-                            <input type="email" placeholder="Email">
+area-philadelphia.html-                        </div>
+area-philadelphia.html-                        <input type="text" placeholder="Address or City" value="Philadelphia" required style="margin-bottom: 0.5rem; width: 100%;">
+area-philadelphia.html-                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-philadelphia.html-                            <option value="" disabled selected>Service Needed</option>
+area-philadelphia.html-                            <option value="diagnostics">Engine Diagnostics</option>
+area-philadelphia.html-                            <option value="oil-change">Oil Change</option>
+area-philadelphia.html-                            <option value="brakes">Brakes & Rotors</option>
+area-philadelphia.html-                            <option value="battery">Battery, Starter, Alternator</option>
+area-philadelphia.html-                            <option value="suspension">Suspension & Steering</option>
+area-philadelphia.html-                            <option value="ac-repair">A/C Repair</option>
+area-philadelphia.html-                            <option value="other">Other Repair</option>
+--
+area-philadelphia.html:            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.closest('.modal-overlay').classList.remove('active'); document.body.classList.remove('no-scroll');">
+area-philadelphia.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-philadelphia.html-                    <input type="text" placeholder="First Name" required>
+area-philadelphia.html-                    <input type="text" placeholder="Last Name" required>
+area-philadelphia.html-                </div>
+area-philadelphia.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-philadelphia.html-                    <input type="tel" placeholder="Phone" required>
+area-philadelphia.html-                    <input type="email" placeholder="Email">
+area-philadelphia.html-                </div>
+area-philadelphia.html-                <input type="text" placeholder="Address or City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-philadelphia.html-                <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-philadelphia.html-                    <option value="" disabled>Service Needed</option>
+area-philadelphia.html-                    <option value="diagnostics">Engine Diagnostics</option>
+area-philadelphia.html-                    <option value="oil-change">Oil Change</option>
+area-philadelphia.html-                    <option value="brakes">Brakes & Rotors</option>
+area-philadelphia.html-                    <option value="battery">Battery, Starter, Alternator</option>
+area-philadelphia.html-                    <option value="suspension">Suspension & Steering</option>
+area-philadelphia.html-                    <option value="ac-repair">A/C Repair</option>
+area-philadelphia.html-                    <option value="other" selected>Other Repair</option>
+--
+area-south-philly.html:                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+area-south-philly.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-south-philly.html-                            <input type="text" placeholder="First Name" required>
+area-south-philly.html-                            <input type="text" placeholder="Last Name" required>
+area-south-philly.html-                        </div>
+area-south-philly.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-south-philly.html-                            <input type="tel" placeholder="Phone" required>
+area-south-philly.html-                            <input type="email" placeholder="Email">
+area-south-philly.html-                        </div>
+area-south-philly.html-                        <input type="text" placeholder="Address or City" value="South Philly" required style="margin-bottom: 0.5rem; width: 100%;">
+area-south-philly.html-                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-south-philly.html-                            <option value="" disabled selected>Service Needed</option>
+area-south-philly.html-                            <option value="diagnostics">Engine Diagnostics</option>
+area-south-philly.html-                            <option value="oil-change">Oil Change</option>
+area-south-philly.html-                            <option value="brakes">Brakes & Rotors</option>
+area-south-philly.html-                            <option value="battery">Battery, Starter, Alternator</option>
+area-south-philly.html-                            <option value="suspension">Suspension & Steering</option>
+area-south-philly.html-                            <option value="ac-repair">A/C Repair</option>
+area-south-philly.html-                            <option value="other">Other Repair</option>
+--
+area-south-philly.html:            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.closest('.modal-overlay').classList.remove('active'); document.body.classList.remove('no-scroll');">
+area-south-philly.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-south-philly.html-                    <input type="text" placeholder="First Name" required>
+area-south-philly.html-                    <input type="text" placeholder="Last Name" required>
+area-south-philly.html-                </div>
+area-south-philly.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-south-philly.html-                    <input type="tel" placeholder="Phone" required>
+area-south-philly.html-                    <input type="email" placeholder="Email">
+area-south-philly.html-                </div>
+area-south-philly.html-                <input type="text" placeholder="Address or City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-south-philly.html-                <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-south-philly.html-                    <option value="" disabled>Service Needed</option>
+area-south-philly.html-                    <option value="diagnostics">Engine Diagnostics</option>
+area-south-philly.html-                    <option value="oil-change">Oil Change</option>
+area-south-philly.html-                    <option value="brakes">Brakes & Rotors</option>
+area-south-philly.html-                    <option value="battery">Battery, Starter, Alternator</option>
+area-south-philly.html-                    <option value="suspension">Suspension & Steering</option>
+area-south-philly.html-                    <option value="ac-repair">A/C Repair</option>
+area-south-philly.html-                    <option value="other" selected>Other Repair</option>
+--
+area-west-philly.html:                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+area-west-philly.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-west-philly.html-                            <input type="text" placeholder="First Name" required>
+area-west-philly.html-                            <input type="text" placeholder="Last Name" required>
+area-west-philly.html-                        </div>
+area-west-philly.html-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-west-philly.html-                            <input type="tel" placeholder="Phone" required>
+area-west-philly.html-                            <input type="email" placeholder="Email">
+area-west-philly.html-                        </div>
+area-west-philly.html-                        <input type="text" placeholder="Address or City" value="West Philly" required style="margin-bottom: 0.5rem; width: 100%;">
+area-west-philly.html-                        <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-west-philly.html-                            <option value="" disabled selected>Service Needed</option>
+area-west-philly.html-                            <option value="diagnostics">Engine Diagnostics</option>
+area-west-philly.html-                            <option value="oil-change">Oil Change</option>
+area-west-philly.html-                            <option value="brakes">Brakes & Rotors</option>
+area-west-philly.html-                            <option value="battery">Battery, Starter, Alternator</option>
+area-west-philly.html-                            <option value="suspension">Suspension & Steering</option>
+area-west-philly.html-                            <option value="ac-repair">A/C Repair</option>
+area-west-philly.html-                            <option value="other">Other Repair</option>
+--
+area-west-philly.html:            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!'); this.closest('.modal-overlay').classList.remove('active'); document.body.classList.remove('no-scroll');">
+area-west-philly.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-west-philly.html-                    <input type="text" placeholder="First Name" required>
+area-west-philly.html-                    <input type="text" placeholder="Last Name" required>
+area-west-philly.html-                </div>
+area-west-philly.html-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin-bottom: 0.5rem;">
+area-west-philly.html-                    <input type="tel" placeholder="Phone" required>
+area-west-philly.html-                    <input type="email" placeholder="Email">
+area-west-philly.html-                </div>
+area-west-philly.html-                <input type="text" placeholder="Address or City" required style="margin-bottom: 0.5rem; width: 100%;">
+area-west-philly.html-                <select required style="margin-bottom: 0.5rem; width: 100%;">
+area-west-philly.html-                    <option value="" disabled>Service Needed</option>
+area-west-philly.html-                    <option value="diagnostics">Engine Diagnostics</option>
+area-west-philly.html-                    <option value="oil-change">Oil Change</option>
+area-west-philly.html-                    <option value="brakes">Brakes & Rotors</option>
+area-west-philly.html-                    <option value="battery">Battery, Starter, Alternator</option>
+area-west-philly.html-                    <option value="suspension">Suspension & Steering</option>
+area-west-philly.html-                    <option value="ac-repair">A/C Repair</option>
+area-west-philly.html-                    <option value="other" selected>Other Repair</option>
